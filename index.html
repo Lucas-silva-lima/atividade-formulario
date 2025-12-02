@@ -62,18 +62,12 @@
                     <input type="password" id="senha2" name="senha2" required>
                 </fieldset>
                 <h3>Escolha o plano</h3>
-                <fieldset>
-                    <div class="checkbox-group">
-                        <label for="mensal">Mensal - R$20.90</label>
-                        <input type="checkbox" id="mensal" name="pagamento">
-
-                        <label for="trimestal">Trimestral - R$39.90</label>
-                        <input type="checkbox" id="trimestal" name="pagamento">
-
-                        <label for="anual">Anual - R$59.90</label>
-                        <input type="checkbox" id="anual" name="pagamento">
-                    </div>
-                </fieldset>
+                <select name="plano" id="plano" required>
+                    <option value="">Selecione um plano</option>
+                    <option value="mensal">Mensal - R$20.90</option>
+                    <option value="trimestral">Trimestral - R$39.90</option>
+                    <option value="anual">Anual - R$59.90</option>
+                </select>
                 <label for="termos">Aceito os termos e condições</label>
                 <input type="checkbox" id="termos" name="termos" required>
                 <br>
