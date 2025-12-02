@@ -36,6 +36,13 @@ button[type="reset"]{
     background: linear-gradient(150deg, #555555, #242323);
 }
 
+select{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #000000;
+    margin-bottom: 1rem;
+}
 .form h3{
     text-align: center;
     color: #971c1c;
