@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #242323;
+}
+
+main{
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 1rem;
+    background: #ecebeb;
+    border-radius: 8px;
+}
+
+label{
+    display: block;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+}
+fieldset{
+    border: 2px solid #971c1c;
+    border-radius: 10px;
+}
+
+button{
+    background: linear-gradient(150deg, #971c1c, #242323);
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 1rem;
+    font-size: 1.1rem;
+}
+
+button[type="reset"]{
+    background: linear-gradient(150deg, #555555, #242323);
+}
+
+.form h3{
+    text-align: center;
+    color: #971c1c;
+}
+
+.radio-group, .checkbox-group {
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.radio-group input, .check-box input{
+    width: auto;
+    margin-right: 0.5rem;
+    margin-bottom: 0;
+}
+
+.botoes{
+    text-align: center;
+    margin-top: 2rem;
+}
